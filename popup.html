@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="head">
+    <div class="head-text">
+      <h1>أدوات الذكاء الاصطناعي الأكثر استخدامًا</h1>
+      <span id="updated-badge" class="badge">جارِ التحميل…</span>
+    </div>
+    <button id="refresh-btn" class="icon-btn" title="تحديث الترتيب من المصدر الحي">↻</button>
+  </header>
+
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="ابحث باسم الأداة…" autocomplete="off" />
+  </div>
+
+  <nav id="tabs" class="tabs" aria-label="التصنيفات"></nav>
+
+  <main id="list" class="list"></main>
+
+  <footer class="foot">
+    <label class="live-toggle">
+      <input type="checkbox" id="live-toggle" />
+      تحديث حي يومي من مصدر خارجي
+    </label>
+    <span id="live-status" class="live-status"></span>
+  </footer>
+
+  <script src="data/tools.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
