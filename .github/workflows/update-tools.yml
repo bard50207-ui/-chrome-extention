@@ -1,0 +1,30 @@
+name: update-tools
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rank tools by Wikipedia pageviews and write tools.json
+        run: python3 scripts/update_tools.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "تحديث ترتيب الأدوات اليومي"
+            git push
+          fi

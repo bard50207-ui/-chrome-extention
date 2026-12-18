@@ -1,9 +1,7 @@
-// ===== الطبقة الحية (اختيارية) =====
-// عنوان مصدر خارجي يرجّع JSON على شكل مصفوفة أدوات مرتبة، مثلًا:
-// [ { "url": "https://chatgpt.com", "name": "ChatGPT", "desc": "..." }, ... ]
-// url هو الحقل الإلزامي، والترتيب داخل المصفوفة هو ترتيب الاستخدام.
-// اتركه فارغًا لتعمل القائمة الثابتة فقط.
-const LIVE_SOURCE_URL = "";
+// ===== الطبقة الحية =====
+// المصدر: tools.json في نفس الريبو، بيتحدث يوميًا تلقائيًا عبر GitHub Action
+// (.github/workflows/update-tools.yml) من مشاهدات ويكيبيديا لآخر 7 أيام.
+const LIVE_SOURCE_URL = "https://raw.githubusercontent.com/bard50207-ui/-chrome-extention/main/tools.json";
 
 const CACHE_KEY = "liveCache";
 const LIVE_ENABLED_KEY = "liveEnabled";
@@ -166,10 +164,13 @@ async function fetchLive(force) {
   }
 
   const origin = new URL(LIVE_SOURCE_URL).origin + "/*";
-  const granted = await chrome.permissions.request({ origins: [origin] });
-  if (!granted) {
-    setLiveStatus("تم رفض إذن الوصول للمصدر", true);
-    return null;
+  const already = await chrome.permissions.contains({ origins: [origin] });
+  if (!already) {
+    const granted = await chrome.permissions.request({ origins: [origin] });
+    if (!granted) {
+      setLiveStatus("تم رفض إذن الوصول للمصدر", true);
+      return null;
+    }
   }
 
   try {
@@ -189,8 +190,9 @@ async function fetchLive(force) {
 async function loadLiveIfEnabled() {
   liveData = null;
   liveError = null;
-  const enabled = (await chrome.storage.local.get(LIVE_ENABLED_KEY))[LIVE_ENABLED_KEY];
-  liveToggle.checked = Boolean(enabled);
+  const enabledStored = (await chrome.storage.local.get(LIVE_ENABLED_KEY))[LIVE_ENABLED_KEY];
+  const enabled = enabledStored !== false;
+  liveToggle.checked = enabled;
   if (!enabled) {
     setLiveStatus("");
     return;
