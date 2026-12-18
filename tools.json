@@ -2,7 +2,7 @@
   {
     "url": "https://chatgpt.com",
     "name": "ChatGPT",
-    "desc": "213330 مشاهدة ويكيبيديا آخر 7 أيام"
+    "desc": "249125 مشاهدة ويكيبيديا آخر 7 أيام"
   },
   {
     "url": "https://chat.deepseek.com",
@@ -22,12 +22,12 @@
   {
     "url": "https://grok.com",
     "name": "Grok",
-    "desc": "8171 مشاهدة ويكيبيديا آخر 7 أيام"
+    "desc": "9563 مشاهدة ويكيبيديا آخر 7 أيام"
   },
   {
     "url": "https://www.canva.com/ai-image-generator",
     "name": "Canva AI",
-    "desc": "7979 مشاهدة ويكيبيديا آخر 7 أيام"
+    "desc": "9412 مشاهدة ويكيبيديا آخر 7 أيام"
   },
   {
     "url": "https://elevenlabs.io",
@@ -37,7 +37,7 @@
   {
     "url": "https://copilot.microsoft.com",
     "name": "Microsoft Copilot",
-    "desc": "4867 مشاهدة ويكيبيديا آخر 7 أيام"
+    "desc": "5802 مشاهدة ويكيبيديا آخر 7 أيام"
   },
   {
     "url": "https://www.grammarly.com",
@@ -47,7 +47,7 @@
   {
     "url": "https://www.midjourney.com",
     "name": "Midjourney",
-    "desc": "2739 مشاهدة ويكيبيديا آخر 7 أيام"
+    "desc": "3236 مشاهدة ويكيبيديا آخر 7 أيام"
   },
   {
     "url": "https://sora.com",
@@ -57,7 +57,7 @@
   {
     "url": "https://claude.ai",
     "name": "Claude",
-    "desc": "1945 مشاهدة ويكيبيديا آخر 7 أيام"
+    "desc": "2282 مشاهدة ويكيبيديا آخر 7 أيام"
   },
   {
     "url": "https://www.notion.so/product/ai",
@@ -67,12 +67,7 @@
   {
     "url": "https://github.com/features/copilot",
     "name": "GitHub Copilot",
-    "desc": "1265 مشاهدة ويكيبيديا آخر 7 أيام"
-  },
-  {
-    "url": "https://runwayml.com",
-    "name": "Runway",
-    "desc": "614 مشاهدة ويكيبيديا آخر 7 أيام"
+    "desc": "1506 مشاهدة ويكيبيديا آخر 7 أيام"
   },
   {
     "url": "https://cursor.com",
@@ -80,33 +75,38 @@
     "desc": "523 مشاهدة ويكيبيديا آخر 7 أيام"
   },
   {
+    "url": "https://www.synthesia.io",
+    "name": "Synthesia",
+    "desc": "402 مشاهدة ويكيبيديا آخر 7 أيام"
+  },
+  {
     "url": "https://firefly.adobe.com",
     "name": "Adobe Firefly",
     "desc": "394 مشاهدة ويكيبيديا آخر 7 أيام"
   },
   {
-    "url": "https://www.synthesia.io",
-    "name": "Synthesia",
-    "desc": "352 مشاهدة ويكيبيديا آخر 7 أيام"
-  },
-  {
     "url": "https://suno.com",
     "name": "Suno",
-    "desc": "199 مشاهدة ويكيبيديا آخر 7 أيام"
+    "desc": "244 مشاهدة ويكيبيديا آخر 7 أيام"
   },
   {
     "url": "https://notebooklm.google.com",
     "name": "NotebookLM",
-    "desc": "177 مشاهدة ويكيبيديا آخر 7 أيام"
+    "desc": "197 مشاهدة ويكيبيديا آخر 7 أيام"
   },
   {
     "url": "https://character.ai",
     "name": "Character.AI",
-    "desc": "131 مشاهدة ويكيبيديا آخر 7 أيام"
+    "desc": "150 مشاهدة ويكيبيديا آخر 7 أيام"
   },
   {
     "url": "https://leonardo.ai",
     "name": "Leonardo AI",
+    "desc": "0 مشاهدة ويكيبيديا آخر 7 أيام"
+  },
+  {
+    "url": "https://runwayml.com",
+    "name": "Runway",
     "desc": "0 مشاهدة ويكيبيديا آخر 7 أيام"
   }
 ]
